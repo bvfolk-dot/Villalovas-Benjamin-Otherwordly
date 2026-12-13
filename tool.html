@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A tool to help you select the perfect interstellar adventure">
+    <meta name="author" content="Benjamin R. Villalovas">
+    <title>Interstellar Adventure Selector</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+<header>
+    <h1>Welcome to the Interstellar Adventure Selector</h1>
+    <p>Use this tool to help you select the perfect interstellar adventure!</p>    
+    <nav>
+        <a id="backToHome" href="index.html">Back to Home</a>
+    </nav>  
+</header>
+<main>
+    <div><audio controls  loop>
+        <source src="audio/grand_project-neon-odyssey-399913.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio> </div>
+    <section id="adventure-selector">
+        <h2>Adventure Selector</h2>
+        <p>Choose your destination and activity to find the perfect interstellar adventure for you! All selections are subject to availability and local regulations.
+            <br>Please ensure you have the necessary permits and travel documents before departure. Check with the local <abbr title="Spaceport Authority">SPA</abbr> 
+            for any additional requirements.</p>
+            <label id="name-label" for="nameInput">Enter your name:</label>
+        <input type="text" id="nameInput" name="nameInput" placeholder="Enter your name">
+            <label id="numOfPlaces-label" for="numOfPlaces">Number of places to visit:</label>
+        <input type="number" id="numOfPlaces" name="numOfPlaces" placeholder="1 - 4" min="1" max="4">
+        <label id="numOfTravelers-label" for="numOfTravelers">Number of travelers:</label>
+        <input type="number" id="numOfTravelers" name="numOfTravelers" placeholder="1 - 10" min="1" max="10">
+        <label id="season-label" for="season">Choose a season:</label>
+        <select id="season" name="season">
+            <option value="" disabled selected>Select a season</option>
+            <option value="warming">Warming</option>
+            <option value="hot">Hot</option>
+            <option value="cooling">Cooling</option>
+                <option value="cold">Cold</option>            
+            </select>
+
+            <label id="activity-label" for="activity">Choose an activity:</label>
+            <select id="activity" name="activity">
+                <option value="" disabled selected>Select an activity</option>
+                <option value="relaxing">Relaxation</option>
+                <option value="shopping">Shopping</option>
+                <option value="hiking">Hiking and Exploration</option>
+                <option value="cultural">Cultural Experiences</option>
+                <option value="hiding">Get Away from it All</option>
+            </select>
+
+        <button id="findAdventure" type="button">Find Adventure</button>
+        
+        <div id="result"></div>
+    </section>
+</main>
+<footer>
+    <ul>
+    <li>For entertainment purposes only.</li>
+    <li><cite><a  href="blob:https://chatgpt.com/762d0087-57d3-4a60-bff0-90f2f459d6f4"></a>All images are for illustrative purposes only.</cite></li>
+    <li><cite><a href="https://chatgpt.com/s/m_6b1c8d47bf408191b51c026bebe68280">illustrative images</a></cite></li>
+    <li><cite><a href="https://chatgpt.com/s/m_6b1c8f84a5c4819188303a384c408cc2">Additional Illustrative Images</a></cite></li>
+    <li><cite><a href="https://chatgpt.com/s/m_6b1b506a45008191bec000f7afa4a902">Additional Images</a></cite></li>
+    <li><cite><a href="https://pixabay.com/users/grand_project-19033897/">Royalty-Free Music by Grand Project from Pixabay</a></cite></li>
+    <li>&copy; 2026 Interstellar Adventures. All rights reserved.</li>
+    </ul>
+</footer>
+<script defer src="script/script.js"></script>
+</body>
+
+</html>  

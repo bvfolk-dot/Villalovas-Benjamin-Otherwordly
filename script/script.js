@@ -40,10 +40,10 @@ function getAdventure() {
   document.body.classList.remove("error-message");
 
   const seasonColor = {
-    "warming": "yellow",
-    "cooling": "lightblue",
-    "cold": "white",
-    "hot": "lightcoral"
+    "warming": "#FFD700",
+    "cooling": "#ADD8E6",
+    "cold": "#FFFFFF",
+    "hot": "#F08080"
   };
   const name = nameInput.value.trim();
   const numOfPlaces = Number(numOfPlacesInput.value);
@@ -51,12 +51,14 @@ function getAdventure() {
   const activity = activitySelect.value;
   const season = seasonSelect.value;
   const warpFactor = 9;
-  const grouppBonus = 334;
+  const groupBonus = 334;
   const perkPointsPerWarpUnit = 120;
   const distanceTraveled = (numOfPlaces * perkPointsPerWarpUnit) / warpFactor;
-  const rewardsPts = grouppBonus * (numOfTravelers * numOfPlaces) * 24.75;
+  const rewardsPts = groupBonus * (numOfTravelers * numOfPlaces) * 24.75;
   const isValidName = /^[A-Za-z]+(?:[\s'-]+[A-Za-z]+)*$/.test(name);
-
+  const color = seasonColor[season];
+  document.body.style.backgroundColor = color;
+  // fixed whole background wll change color.
   if (!isValidName) {
     errorMessage("Please enter a valid name.");
     return;
@@ -85,7 +87,6 @@ function getAdventure() {
     const adventureParagraph = document.createElement("p");
     adventureParagraph.textContent = `Adventure ${i}: ${activity} at ${randomDestination} during the ${season} season.`;
     resultDiv.appendChild(adventureParagraph);
-    adventureParagraph.style.backgroundColor = seasonColor[season];
     additionalInfo(randomDestination, activity);
     addImage(randomDestination);
   }
@@ -332,5 +333,6 @@ function addImage(randomDestination) {
       seasonSelect.value = "";
       resultDiv.replaceChildren();
       resultDiv.classList.remove("error");
+      document.body.style.backgroundColor = "";
       document.body.classList.remove("error-message");
     }
